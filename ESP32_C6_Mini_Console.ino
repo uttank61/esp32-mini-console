@@ -14,8 +14,8 @@
 // =====================================================
 
 // ---------- WIFI SETTINGS ----------
-const char* WIFI_SSID = "uttank180";
-const char* WIFI_PASSWORD = "Uttank180";
+const char* WIFI_SSID = "enter ur ssid";
+const char* WIFI_PASSWORD = "enter ur ssid";
 
 // India time zone
 const char* TZ_INFO = "IST-5:30";
