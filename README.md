@@ -1,5 +1,16 @@
 # ESP32-C6 Mini Console & Smart Clock
-
+> [!WARNING]
+> **PROTOTYPE PROJECT — NOT A FINAL OR PRODUCTION-READY PRODUCT**
+>
+> This project is currently an experimental prototype under active development. Hardware connections, firmware, wireless communication, and individual features may be incomplete, unstable, or untested.
+>
+> - Features described in this README may be planned rather than fully implemented.
+> - Bugs, unexpected behavior, and connection issues may occur.
+> - Hardware wiring and pin configurations may change during development.
+> - ESP-NOW communication and device pairing are still subject to testing.
+> - Do not assume the firmware is reliable enough for critical applications.
+>
+> **Use at your own discretion. Expect changes, bugs, and incomplete functionality.**
 A dual-device embedded systems project built around the **ESP32-C6 Zero**, combining wireless communication, sensor-based interaction, OLED graphics, time synchronization, and a multi-function firmware system.
 
 The project explores how two compact microcontrollers can communicate and coordinate in real time using ESP-NOW, while independently handling displays, physical inputs, sensors, and system utilities.
